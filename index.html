@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://icons8.com/icon/qdQpy48X3Rjv/star">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Lightbox CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css" rel="stylesheet">
+    <title>Anas Travels</title>
+    
+</head>
+<body>
+  
+    <div class="image-container">
+    <img src="pexels-marek-piwnicki-3907296-15174002.jpg" style="width: 1265px;" height="730px">
+    <div class="text"><h1 style="padding-bottom: 2850px;">PLAN YOUR JOURNEY WITH US!</h1>
+      <div class="buttons" style="position: relative; bottom: 2850px;">
+      <a href="#bookplan" class="btn">Book Now</a>
+      <a href="enquiry.html" class="btn btn-secondary">Enquiry</a>
+      </div>
+    </div><hr>
+    <div class="hero-section">
+  <div class="navbar">
+      <img src="Blue and Orange Travel Agency Logo.jpg" Style="height: 50px; width: 100%; border-radius: 3px; margin-left: -200px">
+    <a href="#" target="_blank">Home</a>
+    <a href="about.html" target="_blank">About</a>
+    <a href="contact.html" target="_blank">Contact</a>
+    <a href="review.html" target="_blank">Review</a>
+    <a href="howtoreach.html" target="_blank">How To Reach</a>
+    <a href="visapolicy.html" target="_blank">Visa Policy</a>
+    <a href="LogIn.html" target="_blank">Log in</a>
+  </div>
+ <section class="form-section" id="bookplan">
+  <div class="form-box">
+    <h2>Plan Your Trip</h2>
+    <form action="codes/book.jsp" method="post">
+      <div id="form-group1">
+        <label for="username">Destination:</label>
+        <select name="destination" required style="width: 99%;
+  padding: 10px;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;">
+            <option value="">---Select Destination---</option>
+            <option value="Nainital">Nainital</option>
+            <option value="Chakrata">Chakrata</option>
+            <option value="Kasol">Kasol</option>
+            <option value="Munsiyari">Munsiyari</option>
+            <option value="Ladakh">Ladakh</option>
+            <option value="Munnar">Munnar</option>
+            <option value="Goa">Goa</option>
+            <option value="Kashmir">Kashmir</option>
+            <option value="Rishikesh">Rishikesh</option>
+            <option value="Kedarkantha">Kedarkantha</option>
+            <option value="Chandrashila">Chandrashila</option>
+            <option value="Chandratal">Chandratal</option>
+            <option value="Lonavala">Lonavala</option>
+            <option value="Udaipur">Udaipur</option>
+            <option value="Darjeeling">Darjeeling</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Spiti & Lahaul">Spiti & Lahaul</option>
+            <option value="Manali">Manali</option>
+            <option value="Dhanaulti">Dhanaulti</option>
+        </select>
+      </div>
+
+      <div id="form-group2">
+        <label for="email">Email:</label>
+        <input type="email" name="email" placeholder="Enter your Email" required>
+      </div>
+
+      <div id="form-group3">
+        <label for="date">Travel Date:</label>
+        <input type="date" name="travel_date" required>
+      </div>
+      <div class="form-btn">
+      <button type="submit">Book Now</button>
+      </div>
+    </form>
+  </div>
+ </section><hr>
+ <h2>BEST OFFERS</h2>
+ <center><marquee direction="right" scrollamount="5"><p style="color: red; font-size: small;"><i>CHECK OUT OUR BEST PROMOTION TOURS</p></marquee></center>
+
+  <section class="city-packages">
+  <div class="city-grid">
+    <div class="city-card">
+      <a href="#"><img src="nainital-viewpoint.jpg" alt="Delhi"></a>
+      <div class="card-content">
+        <h3>Nainital</h3>
+        <p>5 Days / 4 Nights</p>
+        <p class="price">₹8,000</p>
+      </div>
+    </div>
+
+    <div class="city-card">
+      <a href="#"><img src="4e0d5d8a-chakrata-1.jpg" alt="Jaipur"></a>
+      <div class="card-content">
+        <h3>Chakrata</h3>
+        <p>3 Days / 2 Nights</p>
+        <p class="price">₹12,000</p>
+      </div>
+    </div>
+
+    <div class="city-card">
+      <a href="#"><img src="Munsiyari.jpg" alt="Manali"></a>
+      <div class="card-content">
+        <h3>Munsiyari</h3>
+        <p>6 Days / 5 Nights</p>
+        <p class="price">₹15,000</p>
+      </div>
+    </div>
+    <div class="city-card">
+      <a href="#"><img src="Gulmarg.jpg" alt="Gulmarg"></a>
+      <div class="card-content">
+        <h3>Gulmarg</h3>
+        <p>7 Days / 6 Nights</p>
+        <p class="price">₹15,500</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="review-section">
+  <h2>Customer Reviews</h2>
+  <div class="review-container">
+    <div class="review-card">
+      <img src="satisfaction.png" alt="Customer Photo">
+      <p class="review-text">"Amazing experience! The tour was well planned and enjoyable."</p>
+      <h4>- Aisha Sharma</h4>
+    </div>
+    <div class="review-card">
+      <img src="five.png" alt="Customer Photo">
+      <p class="review-text">"Highly recommended for anyone looking to explore new places!"</p>
+      <h4>- Rohan Mehta</h4>
+    </div>
+    <div class="review-card">
+      <img src="five-stars.png" alt="Customer Photo">
+      <p class="review-text">"Great service, friendly guides, and unforgettable memories."</p>
+      <h4>- Priya Verma</h4>
+    </div>
+  </div>
+</section>
+<center>
+<div class="video-container">
+    <video autoplay muted loop playsinline>
+      <source src="5154dfcf979257427585c93fa442780d.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+  </div>
+  <section class="why-choose-us" id="more">
+    <div class="overlay">
+      <h2>WHY CHOOSE US</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">&#9733;</div>
+        <h3>Handpicked Hotels</h3>
+        <p>We carefully select the best hotels to ensure your stay is comfortable, clean, and memorable. Only top-rated properties that meet our quality standards make it to your travel plan.</p>
+        <a href="chooseus.html">learn more</a>
+      </div>
+      <div class="card">
+        <div class="icon">&#127760;</div>
+        <h3>World Class Service</h3>
+        <p>We deliver premium-quality service to ensure every part of your journey is smooth, enjoyable, and stress-free.</p>
+        <a href="chooseus.html">learn more</a>
+      </div>
+      <div class="card">
+        <div class="icon">&#128077;</div>
+        <h3>Best Price Guarantee</h3>
+        <p>We offer competitive prices and unbeatable deals, ensuring you get the best value for your money every time you book with us.</p>
+        <a href="chooseus.html">learn more</a>
+      </div>
+    </div>
+  </div>
+</center>
+</section>
+<center>
+<section class="ladakh-offer-section">
+  <div class="ladakh-background">
+    <div class="offer-card">
+      <h2>Group Travel to Ladakh</h2>
+      <p class="price">
+        <span class="discounted">₹12,000</span>
+        <span class="original">₹25,000</span>
+      </p>
+      <p class="desc">
+        Explore the majestic landscapes of Ladakh with our guided group tour. 
+        Limited time offer with huge discount.
+      </p>
+      <a href="ladakh.html" class="btn2">See Details</a>
+    </div>
+  </div>
+</section>
+</center>
+
+<section class="travel-articles-section">
+  <h2>🧳 Travel Articles <a href="article.html">/ Read All Articles</a></h2>
+  <div class="travel-articles-grid">
+
+    <div class="travel-card">
+      <a href="article.html"><img src="forest-7179046_1920.jpg" alt="Forest Walk">
+      <div class="travel-card-overlay">
+        <h3>Change your place and get the fresh air</h3>
+        <p><i class="fas fa-clock"></i> June 6, 2024</p>
+      </div>
+      </a>
+    </div>
+
+    <div class="travel-card">
+      <a href="article.html"><img src="StockCake-Sunset forest walk_1752926649.jpg" alt="Tree Sunset">
+      <div class="travel-card-overlay">
+        <h3>Explore the tall trees and sunlight</h3>
+        <p><i class="fas fa-clock"></i> April 15, 2025</p>
+      </div>
+      </a>
+    </div>
+
+    <div class="travel-card">
+      <a href="article.html"><img src="jeremy-bishop-_CFv3bntQlQ-unsplash.jpg" alt="Surfing Ocean">
+      <div class="travel-card-overlay">
+        <h3>Ride the waves and feel the thrill</h3>
+        <p><i class="fas fa-clock"></i> July 2, 2025</p>
+      </div>
+      </a>
+    </div>
+
+  </div>
+</section>
+<section id="gallery" class="gallery-section">
+  <h2>Explore Beautiful Destinations</h2>
+  <div class="gallery-grid">
+
+    <!-- Ladakh -->
+    <a href="ladakh-7545887_1920.jpg" data-lightbox="ladakh" class="gallery-item">
+      <img src="ladakh-7545887_1920.jpg" alt="Ladakh">
+      <div class="gallery-caption">Ladakh</div>
+    </a>
+    <a href="ladakh2.jpg" data-lightbox="ladakh" style="display: none;"></a>
+    <a href="ladakh3.jpg" data-lightbox="ladakh" style="display: none;"></a>
+    <a href="ladakh4.jpg" data-lightbox="ladakh" style="display: none;"></a>
+
+    <!-- Munnar -->
+    <a href="munnar.jpg" data-lightbox="munnar" class="gallery-item">
+      <img src="munnar.jpg" alt="Munnar">
+      <div class="gallery-caption">Munnar</div>
+    </a>
+    <a href="Munnar2.jpg" data-lightbox="munnar" style="display: none;"></a>
+    <a href="munnar3.jpg" data-lightbox="munnar" style="display: none;"></a>
+    <a href="munnar4.jpg" data-lightbox="munnar" style="display: none;"></a>
+
+    <!-- Goa -->
+    <a href="goa.jpg" data-lightbox="goa" class="gallery-item">
+      <img src="goa.jpg" alt="Goa">
+      <div class="gallery-caption">Goa</div>
+    </a>
+    <a href="goa2.jpg" data-lightbox="goa" style="display: none;"></a>
+    <a href="Goa3.jpg" data-lightbox="goa" style="display: none;"></a>
+    <a href="goa4.jpg" data-lightbox="goa" style="display: none;"></a>
+
+    <!-- Kashmir -->
+    <a href="kashmir.jpg" data-lightbox="kashmir" class="gallery-item">
+      <img src="kashmir.jpg" alt="Kashmir">
+      <div class="gallery-caption">Kashmir</div>
+    </a>
+    <a href="kashmir2.jpg" data-lightbox="kashmir" style="display: none;"></a>
+    <a href="kashmir3.jpg" data-lightbox="kashmir" style="display: none;"></a>
+    <a href="kashmir4.jpg" data-lightbox="kashmir" style="display: none;"></a>
+
+    <!-- Munsiyari -->
+    <a href="Munsiyari.jpg" data-lightbox="munsiyari" class="gallery-item">
+      <img src="Munsiyari.jpg" alt="Munsiyari">
+      <div class="gallery-caption">Munsiyari</div>
+    </a>
+    <a href="munsiyari2.jpg" data-lightbox="munsiyari" style="display: none;"></a>
+    <a href="munsiyari3.jpg" data-lightbox="munsiyari" style="display: none;"></a>
+    <a href="munsiyari4.jpg" data-lightbox="munsiyari" style="display: none;"></a>
+
+    <!-- Rishikesh -->
+    <a href="Rishikesh-rafting.jpg" data-lightbox="rishikesh" class="gallery-item">
+      <img src="Rishikesh-rafting.jpg" alt="Rishikesh">
+      <div class="gallery-caption">Rishikesh</div>
+    </a>
+    <a href="rishikesh2.jpg" data-lightbox="rishikesh" style="display: none;"></a>
+    <a href="rishikesh3.jpg" data-lightbox="rishikesh" style="display: none;"></a>
+    <a href="rishikesh4.jpg" data-lightbox="rishikesh" style="display: none;"></a>
+
+    <!-- Kedarkantha -->
+    <a href="kedarkantha.jpg" data-lightbox="kedarkantha" class="gallery-item">
+      <img src="kedarkantha.jpg" alt="Kedarkantha">
+      <div class="gallery-caption">Kedarkantha</div>
+    </a>
+    <a href="kedarkantha2.jpg" data-lightbox="kedarkantha" style="display: none;"></a>
+    <a href="kedarkantha3.jpg" data-lightbox="kedarkantha" style="display: none;"></a>
+    <a href="kedarkantha4.jpg" data-lightbox="kedarkantha" style="display: none;"></a>
+
+    <!-- Chandrashila -->
+    <a href="Chandrashila.jpg" data-lightbox="chandrashila" class="gallery-item">
+      <img src="Chandrashila.jpg" alt="Chandrashila">
+      <div class="gallery-caption">Chandrashila</div>
+    </a>
+    <a href="chandrashila2.jpg" data-lightbox="chandrashila" style="display: none;"></a>
+    <a href="chandrashila3.jpg" data-lightbox="chandrashila" style="display: none;"></a>
+    <a href="chandrashila4.jpg" data-lightbox="chandrashila" style="display: none;"></a>
+
+    <!-- Chandratal -->
+    <a href="chandratal.jpg" data-lightbox="chandratal" class="gallery-item">
+      <img src="chandratal.jpg" alt="Chandratal">
+      <div class="gallery-caption">Chandratal</div>
+    </a>
+    <a href="chandratal2.jpg" data-lightbox="chandratal" style="display: none;"></a>
+    <a href="chandratal3.jpg" data-lightbox="chandratal" style="display: none;"></a>
+    <a href="chandratal4.jpg" data-lightbox="chandratal" style="display: none;"></a>
+
+    <!-- Lonavala -->
+    <a href="Lonavala.jpg" data-lightbox="lonavala" class="gallery-item">
+      <img src="Lonavala.jpg" alt="Lonavala">
+      <div class="gallery-caption">Lonavala</div>
+    </a>
+    <a href="lonavala2.jpg" data-lightbox="lonavala" style="display: none;"></a>
+    <a href="lonavala3.jpg" data-lightbox="lonavala" style="display: none;"></a>
+    <a href="lonavala4.jpg" data-lightbox="lonavala" style="display: none;"></a>
+
+    <!-- Udaipur -->
+    <a href="Udaipur.jpg" data-lightbox="udaipur" class="gallery-item">
+      <img src="Udaipur.jpg" alt="Udaipur">
+      <div class="gallery-caption">Udaipur</div>
+    </a>
+    <a href="udaipur2.jpg" data-lightbox="udaipur" style="display: none;"></a>
+    <a href="udaipur3.jpg" data-lightbox="udaipur" style="display: none;"></a>
+    <a href="udaipur4.jpg" data-lightbox="udaipur" style="display: none;"></a>
+
+    <!-- Darjeeling -->
+    <a href="Darjeeling.jpg" data-lightbox="darjeeling" class="gallery-item">
+      <img src="Darjeeling.jpg" alt="Darjeeling">
+      <div class="gallery-caption">Darjeeling</div>
+    </a>
+    <a href="darjeeling2.jpg" data-lightbox="darjeeling" style="display: none;"></a>
+    <a href="darjeeling3.jpg" data-lightbox="darjeeling" style="display: none;"></a>
+    <a href="darjeeling4.jpg" data-lightbox="darjeeling" style="display: none;"></a>
+
+  </div>
+</section>
+
+<section class="stats-section">
+  <div class="stats-container">
+    <div class="stat-box">
+      <div class="stat-icon"><i class="fas fa-smile"></i></div>
+      <h2 class="counter" data-target="70101">0</h2>
+      <p>HAPPY CUSTOMERS</p>
+    </div>
+    <div class="stat-box">
+      <div class="stat-icon"><i class="fas fa-bus"></i></div>
+      <h2 class="counter" data-target="324">0</h2>
+      <p>AMAZING TOURS</p>
+    </div>
+    <div class="stat-box">
+      <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+      <h2 class="counter" data-target="6409">0</h2>
+      <p>IN BUSINESS</p>
+    </div>
+    <div class="stat-box">
+      <div class="stat-icon"><i class="fas fa-comments"></i></div>
+      <h2 class="counter" data-target="10876">0</h2>
+      <p>SUPPORT CASES</p>
+    </div>
+  </div>
+</section>
+
+      <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box about">
+      <h2>Anas Travels</h2>
+      <p>Turning Travel Plans into Lifelong Stories.</p>
+    </div>
+
+    <div class="footer-box contact">
+      <h3>Contact Info</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lal imli chauraha, Shahjahanpur,UP-242001</p>
+      <p><i class="fas fa-phone"></i> +91 9044250529</p>
+      <p><i class="fas fa-mobile-alt"></i> +91 7651926577</p>
+      <p><i class="fas fa-envelope"></i> anastravels@gmail.com</p>
+      <p><i class="fas fa-globe"></i> anastravels.com</p>
+    </div>
+
+    <div class="footer-box posts">
+      <h3>Recent Posts</h3>
+      <ul>
+        <li><a href="#">Standard Blog Post With Image</a></li>
+        <li><a href="#">Amazing Fullwidth Post</a></li>
+        <li><a href="#">Link Post</a></li>
+        <li><a href="#">Quote Post</a></li>
+        <li><a href="#">Sidebar Post With Slideshow</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-box tags">
+      <h3>Tags</h3>
+      <div class="tag-list">
+        <a href="#">Blog</a>
+        <a href="#">City</a>
+        <a href="#">Design</a>
+        <a href="#">Landscape</a>
+        <a href="#">Model</a>
+        <a href="#">Portrait</a>
+        <a href="#">Street</a>
+        <a href="#">Street Photography</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<footer>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/" target="_blank"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="https://www.twitter.com/" target="_blank"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.instagram.com/" target="_blank"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+        <p>&copy; 2025 Your Travel Website. All Rights Reserved.</p>
+      </footer>
+
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll(".review-card");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("animate-in");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    cards.forEach(card => observer.observe(card));
+  });
+
+  window.addEventListener('load', () => {
+    const video = document.querySelector('.video-container video');
+    video.classList.add('show');
+  });
+
+  const counters = document.querySelectorAll('.counter');
+  let animated = false;
+
+  function animateCounters() {
+    if (animated) return;
+
+    const section = document.querySelector('.stats-section');
+    const sectionTop = section.getBoundingClientRect().top;
+    const windowHeight = window.innerHeight;
+
+    if (sectionTop < windowHeight - 100) {
+      counters.forEach(counter => {
+        const updateCount = () => {
+          const target = +counter.getAttribute('data-target');
+          const count = +counter.innerText;
+          const increment = target / 200; // adjust for speed
+
+          if (count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(updateCount, 10);
+          } else {
+            counter.innerText = target;
+          }
+        };
+        updateCount();
+      });
+      animated = true;
+    }
+  }
+
+  window.addEventListener('scroll', animateCounters);
+  
+</script>
+<!-- Lightbox JS -->
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox-plus-jquery.min.js"></script>
+<script
+    src="https://kit.fontawesome.com/6558443b63.js"
+    crossorigin="anonymous"
+  ></script>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,shrink-to-fin=no">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="Boot3Lib/css/hover-min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="icofont/icofont.min.css">
+    <script src="Boot3Lib/js/bootstrap.min.js"></script>
+
+    <script>
+        var i;
+        function f1()
+        {
+            var strArr="0123456789abcdefh";
+            var code="";
+            for(i=0;i<5;i++)
+            {
+                code=code+strArr[Math.floor(Math.random()*24)];
+            }
+            return code;
+        }
+        function demo()
+        {
+            var c=f1();
+            document.getElementById("ct1").innerHTML=c;
+            document.getElementById("hdn1").value=c;
+        }
+        
+        
+    </script>
+<!--code for jquery-->
+<script>
+    
+    $(document).ready(function(){
+        //code for copy
+        $("body").on("copy",function(a)
+        {
+            a.preventDefault();
+            alert("copy is not allowed");
+        })
+         //code for cut
+        $("body").on("cut",function(a)
+        {
+            a.preventDefault();
+            alert("cut is not allowed");
+        })
+         //code for paste
+        $("body").on("paste",function(a)
+        {
+            a.preventDefault();
+            alert("paste is not allowed");
+        })
+        //disable for right click in my page
+        $("body").bind("contextmenu",function(a)
+        {
+            alert(" ALERT!IN MY REGISTRATION PAGE RIGHT CLICK IS NOT ALLOWED");
+        })
+    })
+</script>
+
+    
+</head>
+
+<body style="overflow-x: hidden; background: wheat">
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/counterup.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/icofont@1.0.0/dist/icofont.min.css">
+    <script src="java.js"></script>
+
+
+
+
+
+    <!-- header           header -->
+    <!-- nav bar and logo -->
+    
+   <!--code for registration-->
+    
+
+
+
+<!------------------------------registration start----------------------------------->
+     <div class="row" style="margin-top:80px; background-size: 100%; min-height: 700px; ">
+  <div class="col-sm-2"></div>
+
+  <!-- Centered Form Column -->
+  <div class="col-sm-8" style=" border: 2px solid black; margin-top:40px;margin-bottom: 100px;
+                     border-radius:16px; font-size:20px;  padding: 20px;background-color: lightcoral;box-shadow: 3px 3px 3px 3px gray">
+    
+    <div class="col-sm-12" style="font-size:50px; font-family: sans-serif; color:teal; font-weight:bold;
+         text-shadow:2px 2px 2px white; text-align: center; line-height: 55px;">REGISTRATION FORM</div>
+
+      <form action="registrationcode" method="post" enctype="multipart/form-data" style="color:white;"><br>
+      <div class="row">
+        <!-- Left Side Fields -->
+        <div class="col-sm-6">
+          Enter Your Name :
+          <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+          Enter Your Father's Name :
+          <input type="text" name="fname" class="form-control" placeholder="Enter your father's name" required>
+          Enter Your Mother's Name :
+          <input type="text" name="mname" class="form-control" placeholder="Enter your mother's name" required>  
+          Gender :
+          <input type="radio" name="gender" value="Male"/> Male
+          <input type="radio" name="gender" value="Female"/> Female
+          <br>
+          Qualification :
+          <select name="qualifi" class="form-control">
+            <option>Select Qualification</option>
+            <option>PHD CSE</option>
+            <option>M.Tech</option>
+            <option>MCA</option>
+            <option>BCA</option>
+            <option>B.Tech</option>
+            <option>Diploma</option>
+            <option>Intermiadiate</option>
+            <option>High School</option>
+          </select>
+          Enter Your Mobile Number :
+          <input type="number" name="mob" class="form-control" placeholder="Enter your phone number" required>  
+          City :
+          <input type="text" name="city" class="form-control" placeholder="Enter your city" required>             
+        </div>
+
+        <!-- Right Side Fields -->
+        <div class="col-sm-6">
+          Email Id :
+          <input type="email" name="email" class="form-control" placeholder="Enter your email" required>2                     
+          Profile Picture :
+          <input type="file" name="profile" class="form-control" required>    
+          Enter State :
+          <select name="state" class="form-control">
+            <option>Select state</option>
+            <option>UP</option>
+            <option>MP</option>
+            <option>MAHARASTRA</option>
+            <option>BIHAR</option>
+            <option>AP</option>
+          </select>
+          <br>
+          Captcha code :
+          <span style="color:red; font-size:28px; font-family:cursive; margin-left: 32px;">
+            <strike id="ct1">Sbs3b</strike>
+          </span>
+          <span class="fa fa-refresh" title="CLICK HERE FOR REFRESH CAPTCHA"
+                style="font-size:31px; margin-left: 2px; cursor:pointer" onclick="demo()"></span>
+          <input type="hidden" name="hdn1" id="hdn1"><br>
+          Enter Above Captcha code :
+          <input type="text" class="form-control" name="cc1" placeholder="Enter captcha code here"/>  
+        </div>
+      </div> 
+      <br>
+      <input type="Submit" value="REGISTER HERE" class="btn btn-success" style="display: block; width: 130px; margin: 0 auto;">
+    </form>
+  </div>
+
+  <div class="col-sm-2"></div>
+</div>
+
+        
+      
+      
+     <!---------------------------------registration end--------------------------------------->   
+          
+    
+    

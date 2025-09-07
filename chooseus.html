@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Why Choose Us | Anas Travels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      padding-top: 80px;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 15px 20px;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00ffd5;
+    }
+
+    header {
+      text-align: center;
+      margin: 20px auto 40px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      color: #ffcc00;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #ddd;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px;
+      box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeUp 1s ease-in-out;
+    }
+
+    .section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .section img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      filter: brightness(0.95);
+      transition: filter 0.4s;
+    }
+
+    .section:hover img {
+      filter: brightness(1.05);
+    }
+
+    .section h2 {
+      font-size: 2em;
+      color: #00ffd5;
+      margin-bottom: 15px;
+    }
+
+    .section p {
+      font-size: 1.1em;
+      color: #eee;
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .section ul {
+      padding-left: 20px;
+      list-style-type: square;
+      color: #ddd;
+    }
+
+    .section ul li {
+      margin-bottom: 10px;
+    }
+
+    em {
+      color: #ffa;
+    }
+
+    .back-link {
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    .back-link a {
+      color: #00ff99;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s ease;
+    }
+
+    .back-link a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(60px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      header h1 {
+        font-size: 2em;
+      }
+
+      .section img {
+        height: 180px;
+      }
+
+      .section h2 {
+        font-size: 1.5em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#hotels">Hotels</a>
+    <a href="#service">Service</a>
+    <a href="#pricing">Pricing</a>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Why Choose Anas Travels</h1>
+    <p>Discover what makes us different</p>
+  </header>
+
+  <!-- Section 1 -->
+  <div class="section" id="hotels">
+    <img src="hotels.jpg" alt="Handpicked Hotels">
+    <h2>🏨 Handpicked Hotels</h2>
+    <p>We select only the best-rated and most comfortable hotels to make your journey luxurious and stress-free.</p>
+    <ul>
+      <li>Verified top reviews</li>
+      <li>Luxury + Budget Options</li>
+      <li>Central locations with amenities</li>
+      <li>Strict cleanliness protocols</li>
+    </ul>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="section" id="service">
+    <img src="service.jpg" alt="World Class Service">
+    <h2>🌐 World Class Service</h2>
+    <p>From planning to travel, our team ensures seamless support every step of the way.</p>
+    <ul>
+      <li>24x7 live customer support</li>
+      <li>Tour experts & local guides</li>
+      <li>Flexible custom packages</li>
+      <li>Real-time trip tracking</li>
+    </ul>
+    <p><em>"Their customer service is unmatched. We had a dream trip!" – Satisfied Client</em></p>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="section" id="pricing">
+    <img src="price.jpg" alt="Best Price Guarantee">
+    <h2>💸 Best Price Guarantee</h2>
+    <p>We give you unbeatable prices and transparent rates on every trip. What you see is what you pay.</p>
+    <ul>
+      <li>Lowest price matching</li>
+      <li>Deals, discounts & combo offers</li>
+      <li>No hidden fees</li>
+      <li>Special student and family rates</li>
+    </ul>
+    <p><em>Compare with any site – our offers are the most competitive!</em></p>
+  </div>
+
+  <!-- Back to Home -->
+  <div class="back-link">
+    <a href="index.html">← Back to Home</a>
+  </div>
+
+</body>
+</html>

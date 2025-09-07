@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ladakh Tour Details - Anas Travels</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff;
+      animation: fadeIn 1.2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .hero {
+      background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url("ladakh-7545887_1920.jpg") center/cover no-repeat;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      max-width: 700px;
+    }
+
+    .details-section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+
+    .price-box {
+      margin: 40px 0;
+      background: #fff7f0;
+      padding: 30px;
+      text-align: center;
+      border-radius: 10px;
+      border: 2px dashed #ff6f00;
+    }
+
+    .price-box h2 {
+      font-size: 2rem;
+      color: #ff6f00;
+    }
+
+    .price-box del {
+      color: grey;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin: 20px 10px;
+      background-color: #ff6f00;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .cta-btn:hover {
+      background-color: #e55d00;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Discover Ladakh</h1>
+    <p>Adventure awaits you in the mystical landscapes of Ladakh. Breathtaking views, spiritual monasteries, and thrilling rides.</p>
+    <a href="#tour-details" class="cta-btn">Explore More</a>
+  </section>
+
+  <section id="tour-details" class="details-section">
+    <h2 style="text-align:center;">Tour Highlights</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Leh & Pangong Lake</h3>
+        <p>Visit the world-famous Pangong Tso Lake and explore the beauty of Leh city.</p>
+      </div>
+      <div class="card">
+        <h3>Royal Enfield Rides</h3>
+        <p>Ride across Khardung La – the highest motorable pass on classic Enfield bikes.</p>
+      </div>
+      <div class="card">
+        <h3>Local Cuisine</h3>
+        <p>Taste authentic Tibetan and Ladakhi food in traditional style homes.</p>
+      </div>
+    </div>
+
+    <div class="price-box">
+      <h2>₹12,000 <del>₹25,000</del></h2>
+      <p>Limited time discount for group bookings. Book now!</p>
+      <a href="booking.html" class="cta-btn">Book Now</a>
+      <a href="index.html" class="cta-btn">Back to Home</a>
+    </div>
+  </section>
+
+</body>
+</html>

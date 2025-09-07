@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>How to Reach | Anas Travels</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #e0f7fa, #f0f8ff);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    .main-container {
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .title {
+      font-size: 38px;
+      font-weight: 700;
+      color: #00a693;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.6s ease-out;
+    }
+
+    .title.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #666;
+      max-width: 700px;
+      margin: 0 auto 60px;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.6s ease-out 0.2s;
+    }
+
+    .subtitle.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reach-options {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .reach-card-link {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .reach-card {
+      width: 300px;
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(12px);
+      border-radius: 18px;
+      padding: 30px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.3);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+      transform: scale(0.9);
+      opacity: 0;
+    }
+
+    .reach-card.visible {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .reach-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .reach-card i {
+      font-size: 50px;
+      color: #00b4db;
+      margin-bottom: 20px;
+      transition: color 0.3s ease;
+    }
+
+    .reach-card:hover i {
+      color: #007caa;
+    }
+
+    .reach-card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .reach-card p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .home-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 60px;
+      padding: 12px 25px;
+      background-color: #00b4db;
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .home-btn i {
+      font-size: 18px;
+    }
+
+    .home-btn:hover {
+      background-color: #007caa;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      margin-top: 80px;
+      background: #f0f0f0;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .title {
+        font-size: 30px;
+      }
+
+      .reach-options {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+      }
+
+      .reach-card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="main-container">
+    <div class="title reveal">How to Reach</div>
+    <p class="subtitle reveal">
+      Choose the most convenient way to reach your dream destination with Anas Travels.
+    </p>
+
+    <div class="reach-options">
+
+      <!-- Card 1: Flight -->
+      <a href="flight.html" class="reach-card-link">
+        <div class="reach-card reveal">
+          <i class="fas fa-plane"></i>
+          <h3>By Flight</h3>
+          <p>Fly into nearby international or domestic airports with daily connections from major cities.</p>
+        </div>
+      </a>
+
+      <!-- Card 2: Train -->
+      <a href="train.html" class="reach-card-link">
+        <div class="reach-card reveal">
+          <i class="fas fa-train"></i>
+          <h3>By Train</h3>
+          <p>Travel comfortably via India's extensive and scenic railway network to your destination.</p>
+        </div>
+      </a>
+
+      <!-- Card 3: Bus -->
+      <a href="bus.html" class="reach-card-link">
+        <div class="reach-card reveal">
+          <i class="fas fa-bus"></i>
+          <h3>By Bus</h3>
+          <p>Enjoy budget-friendly bus services that connect nearby towns and major cities directly.</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Back to Home Button -->
+    <a href="index.html" class="home-btn">
+      <i class="fas fa-home"></i> Back to Home
+    </a>
+  </div>
+
+  <footer>
+    &copy; 2025 Anas Travels. All rights reserved.
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    reveals.forEach(reveal => {
+      observer.observe(reveal);
+    });
+  </script>
+
+</body>
+</html>

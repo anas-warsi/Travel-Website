@@ -1,0 +1,28 @@
+<!---wap in js to use of hide and show password-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function f1(){
+            var b=document.getElementById("b2").innerText;
+            if(b=="SHOW")
+        {
+            document.getElementById("t1").type="text";
+            document.getElementById("b2").innerText="Hide";
+        }
+        else{
+            document.getElementById("t1").type="password";
+            document.getElementById("b2").innerText="SHOW";
+        }
+        }
+    </script>
+</head>
+<body>
+    Enter any password
+    <input type="password" id="t1"/>
+    <button id="b2" onclick="f1()">SHOW</button>
+</body>
+</html>

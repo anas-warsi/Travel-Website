@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            .booking-section {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f0f8ff;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.booking-section h2 {
+  text-align: center;
+  color: #1e90ff;
+  margin-bottom: 20px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booking-form input,
+.booking-form textarea {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+.booking-form textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+.booking-form button {
+  background-color: #1e90ff;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.booking-form button:hover {
+  background-color: #006ad1;
+}
+
+        </style>
+    </head>
+    <body>
+        <section class="booking-section">
+  <h2>Book Your Travel</h2>
+  <form action="codes/booking.jsp" method="post" class="booking-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+    <input type="date" name="travel_date" required>
+    <input type="number" name="members" placeholder="No. of Members" required>
+    <textarea name="message" placeholder="Your Message"></textarea>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+    </body>
+</html>
